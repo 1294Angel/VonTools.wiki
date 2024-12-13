@@ -1,22 +1,82 @@
-Welcome to the VonTools wiki!
-Vontools is a rigging assistance addon made to improve rigging and technical animation workflows.
-This wiki is accurate as of version 0.1.2
+# Welcome to the VonTools Wiki!  
 
+VonTools is a rigging assistance addon designed to improve rigging and technical animation workflows. This documentation is accurate as of **version 0.1.2**.  
 
-**What each button does:**
+---
 
-Rigging tools
-- Bone Search: Input a string and it will look through the currently selected armature for that specific bone and select it if it is found (String must be exact)
-- Add Custom Bone: Allows the user to set a custom boneshape based on existing presets that either come with the addon or are added by the user themselves with the next button. To use, select a bone or bones in pose mode and then select the mesh you want them to look like in the dropdown menu and choose whether they should be solid shapes or wireframes.
-- Save Control: Allows user to save a custom bonehshape to the addon by selecting a mesh and pressing the button.
-- Mass Set Constraint Space: Allows user to change the constraint spaces of all constraints on selected bones or specific types of constraint on selected bones -- WARNING -- Currently does not change options based on type of constraint. Please double check possible constriant spaces where you are unsure. For reference, Local World and Custom spaces are avalible on all.
-- Colorize Rig: Should colour the rig based on the left and right side of the body for easier visualisation for animators
-- Weight Hammer: Averages out selected vertex weights to the nearby verteicies. Will assist in cleaning up rogue verts and less than stellar areas of deformation
-- Clear Vertex Weights: Clears all vertex weights from selected verticies.
+## Features Overview  
 
-VRChat Tools
-- Save Bone Name To Dict: Allows the saving of bonenames to a json dictionary that will be read by the next button in order to standardize names between different armatures to facilitiate merging them. To use, select the bone that is not being properly identified, then press the button and choose which dictionary to add the name of that bone to and what the standardized name should be from the list of pre-existing names.
-- Initialize armatures: This does a lot of things which will be listed in more detail, but in short. It merges 2 skeletal meshes. To use, select the armatures you want to merge (Selecting the one you want to merge all the meshes and bones to last) then press the button. It will automatically attempt to standardize the names; however, any it finds multiple options for it will provide a dropdown menu to allow you to choose what it should be called. It will then create any bones that could not be found in the active mesh before attaching the meshes from the other armatures to the active armature, including changing the armature modifiers and the parent. This should preserve weights and the relative position to the origin of the armature itself. KEEP IN MIND, this is rough and it cannot magically predict the location of certain bones, so tweaking will still be needed.
+### Rigging Tools  
 
-Any bugs or issues that are found please inform me in the "Issues" tab.
-Any suggestions mention... Somewhere I guess or message whoever sent you this addon and they can pass it up the chain
+1. **Bone Search**  
+   - **Description:** Searches for a specific bone in the currently selected armature and selects it.  
+   - **How to Use:**  
+     - Input the exact bone name in the search field.  
+     - The addon will look for and select the matching bone.  
+
+2. **Add Custom Bone**  
+   - **Description:** Assigns a custom bone shape from presets or user-added shapes.  
+   - **How to Use:**  
+     - In Pose Mode, select the desired bone(s).  
+     - Choose a mesh from the dropdown menu.  
+     - Select whether the shape should appear as a solid or wireframe.  
+
+3. **Save Control**  
+   - **Description:** Saves a custom bone shape to the addon.  
+   - **How to Use:**  
+     - Select a mesh in the viewport.  
+     - Press the `Save Control` button to store it as a custom bone shape.  
+
+4. **Mass Set Constraint Space**  
+   - **Description:** Adjusts the constraint spaces for selected bones or specific constraint types.  
+   - **Warning:**  
+     - This tool doesn’t adjust settings based on constraint type.  
+     - Double-check your constraints, especially for `Local`, `World`, or `Custom` spaces, as these are universally available.  
+
+5. **Colorize Rig**  
+   - **Description:** Colors the rig to visually distinguish the left and right sides of the body, aiding animators.  
+
+6. **Weight Hammer**  
+   - **Description:** Averages vertex weights to clean up rogue vertices and improve deformation quality.  
+
+7. **Clear Vertex Weights**  
+   - **Description:** Clears all vertex weights from the selected vertices.  
+
+---
+
+### VRChat Tools  
+
+1. **Save Bone Name to Dictionary**  
+   - **Description:** Saves bone names to a JSON dictionary for standardization across armatures.  
+   - **How to Use:**  
+     - Select a bone that isn’t being recognized.  
+     - Press the button and choose a dictionary to save the bone name.  
+     - Assign a standardized name from the list of pre-existing names.  
+
+2. **Initialize Armatures**  
+   - **Description:** Merges two skeletal meshes into a single armature.  
+   - **How to Use:**  
+     - Select the armatures to merge (select the target armature last).  
+     - Press the `Initialize Armatures` button.  
+     - The addon will:  
+       - Standardize bone names (prompting for conflicts).  
+       - Create any missing bones in the active mesh.  
+       - Attach meshes from the other armature(s) to the active armature.  
+       - Update armature modifiers and parenting while preserving weights and relative positions.  
+
+   - **Note:**  
+     - This process is not perfect and may require manual adjustments, especially for bone positioning.  
+
+---
+
+## Reporting Bugs and Suggestions  
+
+- **Bugs:**  
+  - Report any issues via the **Issues** tab on this repository.  
+
+- **Suggestions:**  
+  - Share suggestions either through the appropriate channels or by contacting the person who provided this addon.  
+
+---
+
+Thank you for using VonTools!  
